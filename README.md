@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 🛒 Retail Sales & Customer Insights Dashboard
 
 An end-to-end data analytics project that transforms raw retail transaction data into actionable business insights using **SQL**, **Python**, and **Power BI**.
@@ -173,7 +173,3 @@ from the data.
 
 ---
 
-*Built as a portfolio project to demonstrate data analyst skills for internship and entry-level roles.*
-=======
-# retail-sales-analysis
->>>>>>> 20e7ffa3ef6662cc9610677a0d373e0370887304
